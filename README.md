@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hey, moi c'est Nollan 👋
-### Étudiant BTS SIO SISR · Passionné par les systèmes, les réseaux & la cybersécurité
+### Alternant TSSR · Passionné par les systèmes, les réseaux & la cybersécurité
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=IT+Student+%7C+BTS+SIO+SISR;Syst%C3%A8mes+%26+R%C3%A9seaux+%7C+Helpdesk;Passionn%C3%A9+de+Cybersec+%26+CTF;Toujours+en+train+d'apprendre+%F0%9F%9A%80)](https://git.io/typing-svg)
 
@@ -15,7 +15,7 @@
 
 ## À propos de moi
 
-Étudiant en **BTS SIO option SISR** basé en **Bretagne 🌊**, je me passionne pour tout ce qui touche à l'administration des systèmes, la sécurité réseau et l'automatisation des tâches.
+Alternant en **TSSR** basé en **Bretagne 🌊**, je me passionne pour tout ce qui touche à l'administration des systèmes, la sécurité réseau et l'automatisation des tâches.
 
 -  **Actuellement à la recherche d'une alternance** en administration systèmes & réseaux ou helpdesk
 -  En veille active sur la **cybersécurité** et les plateformes **CTF**
@@ -79,15 +79,10 @@
 ## 🎓 Formation
 
 ```
-BTS SIO Services Informatiques aux Organisations
-Option SISR Solutions d'Infrastructure, Systèmes et Réseaux
+Alternant TSSR, Technicien Systèmes et Réseaux
 📍 Bretagne, France
 ```
 
-**Blocs de compétences :**
-- Bloc 1 Support et mise à disposition de services informatiques
-- Bloc 2 Administration des systèmes et des réseaux
-- Bloc 3 Cybersécurité des services informatiques
 
 ---
 
