@@ -25,15 +25,15 @@
 
 ## 👋 Qui je suis
 
-Salut, moi c'est **Nollan**, basé en **Bretagne** 🌊. Je me forme en administration **systèmes et réseaux** (parcours **BTS SIO SISR** et formation **TSSR**) avec un fort intérêt pour la **cybersécurité**, le **support IT** et l'automatisation.
+Salut, moi c'est **Nollan**, basé en **Bretagne** 🌊. Je me forme en administration **systèmes et réseaux** (**TSSR**) avec un fort intérêt pour la **cybersécurité**, le **support IT** et l'automatisation.
 
 ```yaml
 profil:
   nom: Nollan
   localisation: Bretagne, France
-  formation: TSSR (Technicien Supérieur Systèmes et Réseaux) · BTS SIO SISR
+  formation: TSSR (Technicien Supérieur Systèmes et Réseaux) 
   experience: Ancien stagiaire chez ZEISS Vision France
-  recherche: Alternance en administration systèmes, réseaux ou helpdesk
+  recherche: Alternance en administration systèmes & réseaux
   pratique: Linux, Windows Server, Cisco, VLAN, routage, TryHackMe, Root Me
 ```
 
